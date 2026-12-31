@@ -1,15 +1,24 @@
 {
   "steps": [
     {
+      "step": 1,
       "title": "Draft the scam email checks",
       "needs": "ai",
       "work": "Write the checklist portion for a reader with no technical background. Include at most 10 distinct checks, each with a clear action, one sentence explaining why it matters, and a short made-up example. Use plain language, name no real companies, and make clear that no single clue proves an email is safe or a scam. Keep this portion under 450 words so the closing advice fits within the 600-word limit.",
       "uses": []
     },
     {
+      "step": 2,
       "title": "Write what to do after a click",
       "needs": "ai",
       "work": "Write the checklist’s closing section in under 120 words. Give separate, plain-language instructions for someone who clicked a suspicious link and someone who shared a password. Explain how to reach the real service without using the email link, and cover changing the exposed password and any other accounts that use it. Name no real companies.",
+      "uses": []
+    },
+    {
+      "step": 3,
+      "title": "Draft the closing advice for clicks and shared passwords",
+      "needs": "ai",
+      "work": "Write only the closing section, in under 120 words. Separate what to do if someone clicked a link but entered nothing from what to do if they shared a password. For a click, tell them to close the page and not open anything it downloaded. For a shared password, tell them to go directly to the real site or app, change the password there and anywhere else they reused it, and turn on an extra sign-in check if available. Use plain language and name no real companies.",
       "uses": []
     }
   ]
