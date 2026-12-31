@@ -1,0 +1,1 @@
+Write the checklist’s closing section in under 120 words. Give separate, plain-language instructions for someone who clicked a suspicious link and someone who shared a password. Explain how to reach the real service without using the email link, and cover changing the exposed password and any other accounts that use it. Name no real companies.
